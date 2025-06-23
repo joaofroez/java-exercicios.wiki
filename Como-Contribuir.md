@@ -1,10 +1,10 @@
-# 🤝 Como Contribuir
+# Como Contribuir
 
 Esta página foi criada especialmente para te ajudar a contribuir com o repositório da disciplina, mesmo que você **nunca tenha usado Git ou GitHub antes**. O passo a passo abaixo explica tudo com calma e exemplos.
 
 ---
 
-## 🧠 Pré-requisitos
+## Pré-requisitos
 
 Antes de começar, é importante:
 
@@ -14,13 +14,13 @@ Antes de começar, é importante:
 
 ---
 
-## 📌 O que significa “contribuir”?
+## O que significa “contribuir”?
 
 Contribuir é **adicionar seus exercícios resolvidos, melhorar códigos existentes ou colaborar com a organização do repositório**. Tudo isso de forma controlada e organizada, através do Git e do GitHub.
 
 ---
 
-## 🌱 Etapas para contribuir
+## Etapas para contribuir
 
 ### 1. **Faça um Fork do repositório**
 
