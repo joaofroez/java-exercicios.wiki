@@ -1,6 +1,6 @@
 # 🤝 Como Contribuir
 
-Esta página foi criada especialmente para te ajudar a contribuir com o repositório da disciplina, mesmo que você **nunca tenha usado Git ou GitHub antes**. O passo a passo abaixo explica tudo com calma e exemplos reais.
+Esta página foi criada especialmente para te ajudar a contribuir com o repositório da disciplina, mesmo que você **nunca tenha usado Git ou GitHub antes**. O passo a passo abaixo explica tudo com calma e exemplos.
 
 ---
 
@@ -16,7 +16,7 @@ Antes de começar, é importante:
 
 ## 📌 O que significa “contribuir”?
 
-Contribuir é **adicionar seus exercícios resolvidos, melhorar códigos existentes ou colaborar com a organização do projeto**. Tudo isso de forma controlada e organizada, através do Git e do GitHub.
+Contribuir é **adicionar seus exercícios resolvidos, melhorar códigos existentes ou colaborar com a organização do repositório**. Tudo isso de forma controlada e organizada, através do Git e do GitHub.
 
 ---
 
@@ -113,8 +113,50 @@ Agora o professor poderá revisar e aceitar sua contribuição.
 
 ## 🛠️ Dicas úteis
 
-Verifique se seu fork está atualizado com a main do repositório original.
+Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
+Caso queria atualizar o seu código clonado para sua IDE, realize os seguintes comandos:
 
+1. Abra o terminal na pasta do projeto e digite:
+```bash
+git remote -v
+```
+Caso veja algo assim:
+```perl
+origin  https://github.com/seu-usuario/java-exercicios.git (fetch)
+origin  https://github.com/seu-usuario/java-exercicios.git (push)
+```
+Se aparecer só origin, isso significa que o Git não conhece o repositório original (upstream) ainda.
+2. Adicione o repositório original como upstream (só precisa fazer 1 vez)
+```bash
+git remote add upstream https://github.com/profpantoja/java-exercicios.git
+```
+3. Verifique se adicionou corretamente
+```bash
+git remote -v
+```
+Agora deve aparecer:
+```perl
+origin    https://github.com/seu-usuario/java-exercicios.git (fetch)
+upstream  https://github.com/dono-do-projeto/java-exercicios.git (fetch)
+```
+4. Buscar as atualizações do repositório original
+```bash
+git fetch upstream
+```
+Isso traz os dados mais recentes do repositório original, mas ainda não atualiza sua branch main.
+5. Comparar e/ou sincronizar sua main com a main original
+Para ver se sua main está desatualizada:
+```bash
+git status
+```
+Agora, para atualizar sua main com a original:
+```bash
+git checkout main
+```
+E então rode:
+```bash
+git merge upstream/main
+```
 Sempre use nomes descritivos para suas branches.
 
 Commits pequenos e bem descritos ajudam a manter o repositório organizado.
