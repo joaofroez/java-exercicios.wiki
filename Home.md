@@ -6,5 +6,5 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 ## 📑 Sumário
 
 - [📘 Sobre o repositório](./Sobre-o-repositório)
-- [🤝 Como Contribuir](#-como-contribuir)
+- [🤝 Como Contribuir](./Como-Contribuir)
 - [📌 Por Onde Começar](#-por-onde-começar)
