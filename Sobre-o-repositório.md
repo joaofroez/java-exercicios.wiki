@@ -1,10 +1,11 @@
+# Sobre o repositório
 Este repositório reúne materiais, atividades e exemplos práticos das disciplinas **Linguagens e Técnicas de Programação II** e **Introdução à Orientação a Objetos**, ofertadas no curso de **Sistemas de Informação** (ou áreas correlatas).
 
 Criado e mantido pelo professor [@profpantoja](https://github.com/profpantoja), o repositório serve como uma base central para que os estudantes desenvolvam suas habilidades em **programação orientada a objetos**, utilizando principalmente a linguagem **Java**.
 
 ---
 
-## 🎯 Objetivos
+## Objetivos
 
 O principal objetivo deste repositório é oferecer um espaço colaborativo e bem organizado onde estudantes possam:
 
@@ -29,7 +30,7 @@ A seguir, uma visão geral das principais pastas do repositório:
 
 ---
 
-## 🤝 Colaboração
+## Colaboração
 
 Os estudantes são encorajados a contribuir com:
 
@@ -43,7 +44,7 @@ Consulte a página [Como Contribuir](./Como-Contribuir) para instruções detalh
 
 ---
 
-## 🧭 Importância do Projeto
+## Importância do Projeto
 
 Ao utilizar ferramentas como **Git** e **GitHub**, este repositório também introduz os estudantes a práticas modernas de **desenvolvimento colaborativo**, **controle de versão** e **organização de código** — competências essenciais tanto no mercado profissional quanto no ambiente acadêmico.
 
