@@ -1,0 +1,10 @@
+# ♨️ Wiki - Java Exercícios
+
+Bem-vindo à Wiki do repositório **Java Exercícios**, utilizado nas disciplinas **Linguagens e Técnicas de Programação II** e **Introdução à Orientação a Objetos**. 
+Aqui você encontrará informações organizadas para facilitar o entendimento do projeto, colaborar de forma efetiva e aproveitar melhor o conteúdo disponível.
+
+## 📑 Sumário
+
+- [📘 Visão Geral](#-visão-geral)
+- [🤝 Como Contribuir](#-como-contribuir)
+- [📌 Por Onde Começar](#-por-onde-começar)
