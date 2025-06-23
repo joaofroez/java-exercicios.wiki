@@ -8,3 +8,5 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 - [📘 Sobre o repositório](./Sobre-o-repositório)
 - [🤝 Como Contribuir](./Como-Contribuir)
 - [📌 Por Onde Começar](#-por-onde-começar)
+- [💬 Nomenclatura](#-nomenclatura)
+- [📖​ Material Didático](#-material-didatico)
