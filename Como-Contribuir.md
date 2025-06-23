@@ -114,7 +114,7 @@ Agora o professor poderá revisar e aceitar sua contribuição.
 ## 🛠️ Dicas úteis
 
 Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
-Caso queria atualizar o seu código clonado para sua IDE, realize os seguintes comandos:
+Caso queria atualizar o repositório original para sua cópia(fork) e IDE, realize os seguintes comandos:
 
 1. Abra o terminal na pasta do projeto e digite:
 ```bash
@@ -125,7 +125,8 @@ Caso veja algo assim:
 origin  https://github.com/seu-usuario/java-exercicios.git (fetch)
 origin  https://github.com/seu-usuario/java-exercicios.git (push)
 ```
-Se aparecer só origin, isso significa que o Git não conhece o repositório original (upstream) ainda.
+Faça os passos 2 e 3. Isso significa que o Git não conhece o repositório original (upstream) ainda.
+
 2. Adicione o repositório original como upstream (só precisa fazer 1 vez)
 ```bash
 git remote add upstream https://github.com/profpantoja/java-exercicios.git
@@ -137,14 +138,16 @@ git remote -v
 Agora deve aparecer:
 ```perl
 origin    https://github.com/seu-usuario/java-exercicios.git (fetch)
-upstream  https://github.com/dono-do-projeto/java-exercicios.git (fetch)
+upstream  https://github.com/profpantoja/java-exercicios.git (fetch)
 ```
 4. Buscar as atualizações do repositório original
 ```bash
 git fetch upstream
 ```
 Isso traz os dados mais recentes do repositório original, mas ainda não atualiza sua branch main.
-5. Comparar e/ou sincronizar sua main com a main original
+
+5. Comparar e/ou sincronizar sua main com a main original.
+
 Para ver se sua main está desatualizada:
 ```bash
 git status
