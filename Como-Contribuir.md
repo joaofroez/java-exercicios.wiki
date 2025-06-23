@@ -40,11 +40,13 @@ Um "fork" cria uma cópia do repositório do professor na sua conta do GitHub.
 Depois que você tiver o repositório na sua conta:
 
 Abra o terminal (Git Bash, PowerShell ou VS Code) e digite:
-
+> Comando para clonar o repositório e para entrar na pasta do repositório:
 ```bash
 git clone https://github.com/seu-usuario/java-exercicios.git
 cd java-exercicios
 ```
+---
+
 ### 3. Crie uma nova branch
 Branches são "linhas de trabalho" separadas para você mexer sem afetar as outras.
 
@@ -65,6 +67,7 @@ Se você vai resolver os exercícios de 14 a 20:
 ```bash
 git checkout -b wip-seunome-exercicios-14-ao-20
 ```
+---
 
 ### 4. Faça suas alterações e adicione os arquivos
 Depois de escrever o código, volte ao terminal e execute:
@@ -73,12 +76,16 @@ git add .
 ```
 Isso adiciona todos os arquivos modificados para serem preparados para envio.
 
+---
+
 ### 5. Crie um commit com uma mensagem clara
 
 ```bash
 git commit -m "Adicionando exercícios da lista 14 a 20"
 ```
 O comando serve para registrar (ou salvar) as mudanças que você fez no código no repositório local do Git, junto com uma mensagem explicando o que foi alterado.
+
+---
 
 ### 6. Envie sua branch para o GitHub (push)
 Se for a primeira vez que envia essa branch:
@@ -91,6 +98,8 @@ Se já tiver enviado antes:
 ```bash
 git push
 ```
+---
+
 ### 7. Crie um Pull Request
 1. Vá até o seu repositório no GitHub.
 
@@ -110,6 +119,10 @@ git push
 6. Clique em "Create Pull Request".
 
 Agora o professor poderá revisar e aceitar sua contribuição.
+
+
+***
+
 
 ## 🛠️ Dicas úteis
 
@@ -170,6 +183,8 @@ Se quiser criar uma nova branch baseada em outra já existente:
 ```bash
 git checkout -b wip-nova-branch
 ```
+
+***
 
 ### 🧭 Em caso de dúvida...
 * Se algo der errado:
