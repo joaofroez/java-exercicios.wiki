@@ -84,7 +84,7 @@ O comando serve para registrar (ou salvar) as mudanças que você fez no código
 Se for a primeira vez que envia essa branch:
 
 ```bash
-git push --set-upstream origin wip-joao-exercicios-14-ao-20
+git push --set-upstream origin wip-seunome-exercicios-14-ao-20
 ```
 Se já tiver enviado antes:
 
@@ -113,8 +113,8 @@ Agora o professor poderá revisar e aceitar sua contribuição.
 
 ## 🛠️ Dicas úteis
 
-Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
-Caso queria atualizar o repositório original para sua cópia(fork) e IDE, realize os seguintes comandos:
+* Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
+Para atualizar o repositório original para sua cópia (fork) e IDE, realize os seguintes comandos:
 
 1. Abra o terminal na pasta do projeto e digite:
 ```bash
@@ -160,9 +160,9 @@ E então rode:
 ```bash
 git merge upstream/main
 ```
-Sempre use nomes descritivos para suas branches.
+* Sempre use nomes descritivos para suas branches.
 
-Commits pequenos e bem descritos ajudam a manter o repositório organizado.
+* Commits pequenos e bem descritos ajudam a manter o repositório organizado.
 
 ### 📥 Criar uma branch a partir de outra
 Se quiser criar uma nova branch baseada em outra já existente:
