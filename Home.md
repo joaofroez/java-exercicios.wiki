@@ -9,3 +9,9 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 - [🤝 Como Contribuir](./Como-Contribuir)
 - [💬 Nomenclatura](#-nomenclatura)
 - [📖​ Material Didático](#-material-didatico)
+
+## 📤​ Material complementar
+
+- [📓 VSCode](#-vscode)
+- [📓 Git](#-git)
+- [📓 +info](#-extra)
