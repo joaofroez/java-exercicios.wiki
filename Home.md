@@ -5,6 +5,6 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 
 ## 📑 Sumário
 
-- [📘 Visão Geral](#-visão-geral)
+- [📘 Sobre o Projeto](./Sobre-o-Projeto)
 - [🤝 Como Contribuir](#-como-contribuir)
 - [📌 Por Onde Começar](#-por-onde-começar)
