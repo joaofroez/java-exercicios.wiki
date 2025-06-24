@@ -7,8 +7,8 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 
 - [📘 Sobre o repositório](./Sobre-o-repositório)
 - [🤝 Como Contribuir](./Como-Contribuir)
-- [💬 Nomenclatura](#-nomenclatura)
-- [📖​ Material Didático](#-material-didatico)
+- [💬 Nomenclatura](./Nomenclatura)
+- [📖​ Material Didático](./Material-Didatico)
 
 ## 📤​ Material complementar
 
