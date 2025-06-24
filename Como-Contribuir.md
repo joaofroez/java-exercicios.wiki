@@ -64,6 +64,8 @@ A disciplina usa uma convenção de nomes para branches:
 🔧 Exemplo prático:
 
 Se você vai resolver os exercícios de 14 a 20:
+
+> git checkout -b: cria uma nova branch e já muda para ela automaticamente:
 ```bash
 git checkout -b wip-seunome-exercicios-14-ao-20
 ```
@@ -71,6 +73,8 @@ git checkout -b wip-seunome-exercicios-14-ao-20
 
 ### 4. Faça suas alterações e adicione os arquivos
 Depois de escrever o código, volte ao terminal e execute:
+
+> git add: adiciona arquivos ao staging area, ou seja, prepara os arquivos para serem incluídos no próximo commit:
 ```bash
 git add .
 ```
@@ -80,6 +84,7 @@ Isso adiciona todos os arquivos modificados para serem preparados para envio.
 
 ### 5. Crie um commit com uma mensagem clara
 
+> git commit -m: cria um commit, que é um ponto de salvamento no histórico do Git, também permite que você passe uma mensagem de commit diretamente na linha de comando:
 ```bash
 git commit -m "Adicionando exercícios da lista 14 a 20"
 ```
