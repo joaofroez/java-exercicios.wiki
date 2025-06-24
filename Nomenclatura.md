@@ -89,7 +89,7 @@
 
 ### 🗂️​ Abas do GitHub
 
-🔹 **Code (ou "Código")**
+**Code (ou "Código")**
 * **Função:** Exibe todos os arquivos do repositório (código fonte, pastas, README, etc.).
 
 * Aqui você também encontra:
@@ -102,7 +102,7 @@
 
 * 📌 É a aba principal onde o código está disponível para visualização e download.
 
-**🔹 Issues**
+**Issues**
 * **Função:** Gerencia tarefas, bugs, melhorias e sugestões relacionadas ao projeto.
 
 * Qualquer usuário (com permissão) pode abrir uma issue, como: “Erro ao compilar”, “Adicionar login”, etc.
@@ -111,7 +111,7 @@
 
 📌 Usada como ferramenta de gerenciamento ágil para organizar o que precisa ser feito.
 
-**🔹 Pull Requests (ou PRs)**
+**Pull Requests (ou PRs)**
 * **Função**: Mostra todas as propostas de alterações feitas no código.
 
 * Um PR é criado quando alguém edita o projeto e deseja que essa mudança seja adicionada à branch principal (main, master, etc.).
@@ -120,21 +120,21 @@
 
 * 📌 Muito usada em projetos colaborativos com vários desenvolvedores.
 
-**🔹 Actions**
+**Actions**
 * **Função:** Configura integrações automáticas (CI/CD) como testes, builds, deploys.
 
 * Usa arquivos .yml em .github/workflows/.
 
 * Exemplo: rodar testes automaticamente toda vez que alguém fizer um push.
 
-**🔹 Projects**
+**Projects**
 * **Função:** Área de gerenciamento de projeto, usando quadros estilo Kanban.
 
 * É possível criar colunas como: “A Fazer”, “Em Andamento”, “Concluído”.
 
 * Pode ser vinculado a issues e pull requests.
 
-**🔹 Wiki**
+**Wiki**
 * **Função:** Criação de páginas de documentação estruturada.
 
 * Exemplo: como rodar o projeto, padrões de código, instruções de uso etc.
@@ -143,12 +143,12 @@
 
 * 📌 Uma espécie de "manual" interno do projeto.
 
-**🔹 Security**
+**Security**
 * Mostra alertas de segurança, dependências vulneráveis e permite configurar regras de proteção de branches e permissões.
 
 * Pode integrar com Dependabot para alertas automáticos.
 
-**🔹 Insights**
+**Insights**
 * **Função:** Gráficos e estatísticas sobre o repositório.
 
 * Exibe:
@@ -161,7 +161,7 @@
 
    * Gráfico de rede de branches.
 
-**🔹 Settings**
+**Settings**
 **Função:** Configurações do repositório.
 
 * Aqui você pode:
