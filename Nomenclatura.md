@@ -181,7 +181,7 @@
 * **View:** Interface com o usuário.
 * Ex: menus, telas de entrada (Swing, JavaFX ou console).
 
-* **Controller: **Intermedia as ações entre View e Model.
+* **Controller:** Intermedia as ações entre View e Model.
 * Ex: classe que recebe ações da interface e executa lógica.
 
 ✅ O padrão MVC facilita manutenção, organização e escalabilidade do sistema.
