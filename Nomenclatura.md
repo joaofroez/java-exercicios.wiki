@@ -1,33 +1,39 @@
 ### 🧱 Conceitos Fundamentais
-* Classe: Estrutura que define atributos (variáveis) e comportamentos (métodos) de um objeto. Ex: class Pessoa { ... }
+* Classe: Estrutura que define os atributos (variáveis) e comportamentos (métodos) de um objeto. Ex: class Pessoa { ... }
 
-* Objeto: Instância de uma classe, criada com new. Ex: Pessoa p = new Pessoa();
+* Objeto: Instância de uma classe, criada com a palavra-chave new. Ex: Pessoa p = new Pessoa();
 
-* Atributo: Característica da classe. Ex: String nome;
+* Atributo: Variáveis dentro da classe que representam características do objeto. Ex: String nome;
 
-* Método: Comportamento da classe. Ex: void falar() { ... }
+* Método: Funções dentro da classe que definem comportamentos. Ex: public void falar() { ... }
 
-* Construtor: Inicializa o objeto. Tem o mesmo nome da classe. Ex: public Pessoa(String nome) { ... }
+* Encapsulamento: Princípio que oculta os dados internos de um objeto. Usa modificadores como private, public, protected.
 
-* Encapsulamento: Oculta os dados internos com private e acessa via métodos públicos (get e set).
+* Herança: Capacidade de uma classe herdar atributos e métodos de outra. Ex: class Aluno extends Pessoa { ... }
 
-* Herança: Uma classe herda de outra. Ex: class Aluno extends Pessoa { ... }
+* Polimorfismo: Permite que métodos com o mesmo nome se comportem de formas diferentes dependendo da classe.
 
-* Polimorfismo: Um método pode ter diferentes comportamentos dependendo do contexto.
+* Abstração: Ocultar detalhes e expor apenas o essencial do objeto. Pode ser feita com classes abstratas (abstract) e interfaces.
 
-* Abstração: Mostra apenas o necessário e oculta a complexidade.
+* Construtor: Método especial que inicializa objetos. Tem o mesmo nome da classe. Ex: public Pessoa(String nome) { ... }
 
-* Modificadores de Acesso:
+* Interface: Contrato que define métodos que uma classe deve implementar. Ex: interface Animal { void emitirSom(); }
 
-** public: acesso livre.
+* Pacote (package): Organização lógica de classes. Ex: package com.meuprojeto.models;
 
-** private: apenas na própria classe.
+* Importação: Uso da palavra-chave import para trazer classes de outros pacotes.
 
-** protected: acesso no mesmo pacote ou por herança.
+* Modificadores de acesso:
 
-* this: Referência ao próprio objeto da classe.
+   * public: Acessível de qualquer lugar.
 
-* Sobrecarga (Overload): Mesma função com parâmetros diferentes.
+   * private: Acessível apenas dentro da classe.
 
-* Sobrescrita (Override): Reescrita de um método herdado.
+   * protected: Acessível dentro do pacote e por herança.
+
+* this: Referência ao próprio objeto atual.
+
+* Sobrecarga (Overload): Vários métodos com o mesmo nome, mas diferentes parâmetros.
+
+* Sobrescrita (Override): Redefinir um método herdado da superclasse.do.
 
