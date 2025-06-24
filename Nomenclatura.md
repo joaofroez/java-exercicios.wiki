@@ -174,4 +174,27 @@
 
 ***
 
+***
 
+🧭 Padrão de Projeto MVC (Model-View-Controller)
+Model: Representa os dados e a lógica.
+Ex: classes como Aluno, Livro, Conta.
+
+View: Interface com o usuário.
+Ex: menus, telas de entrada (Swing, JavaFX ou console).
+
+Controller: Intermedia as ações entre View e Model.
+Ex: classe que recebe ações da interface e executa lógica.
+
+✅ O padrão MVC facilita manutenção, organização e escalabilidade do sistema.
+
+
+***
+
+🎲​ Manipulação de Arquivos em Java
+
+
+
+***
+
+💾​ Estrutura de Projeto Java (com Visual Studio Code)
