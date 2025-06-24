@@ -111,7 +111,7 @@ git push
 
 5. Escreva um título e uma descrição clara:
 
-- **Título**: `Adicionar Teste na Avaliação The Boys`
+- **Título**: `Adicionar Exercícios das Listas 14 a 20`
 - **Descrição**:  
   > Adicionando branch que satisfaz a solicitação da Issue `[número da issue]` - `[descrição da issue]`.  
   > A branch implementa os arquivos na pasta `[adicionar o caminho da pasta que foi modificada, em caso de código, como testes unitários, por exemplo]`.
