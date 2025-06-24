@@ -194,8 +194,9 @@ git checkout -b wip-nova-branch
 ### 🧭 Em caso de dúvida...
 * Se algo der errado:
 
-* Pergunte ao professor ou monitores.
+   * Pergunte ao professor ou monitores.
 
-* Consulte os tutoriais da wiki.
+   * Consulte os tutoriais da wiki.
 
-* Use o comando git status para ver o que está acontecendo.
+   * Use o comando git status para ver o que está acontecendo.
+
