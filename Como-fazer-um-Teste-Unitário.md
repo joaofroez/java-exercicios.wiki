@@ -141,4 +141,4 @@ Os resultados são exibidos com ícones:
 
 ---
 
-🧠 *Testes bem escritos são seu escudo contra bugs futuros!*
+
