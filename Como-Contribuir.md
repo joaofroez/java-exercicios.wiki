@@ -1,3 +1,4 @@
+# Sumário
 - [Sobre](#sobre)
 - [Pré-requisitos](#pré-requisitos)
 - [O que significa “contribuir”?](#o-que-significa-contribuir)
