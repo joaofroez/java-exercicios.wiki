@@ -13,7 +13,7 @@
 - [Dicas úteis](#dicas-úteis)
 - [Em caso de dúvida...](#em-caso-de-dúvida)
 
-# Como Contribuir
+# Sobre
 
 Esta página foi criada especialmente para te ajudar a contribuir com o repositório da disciplina, mesmo que você **nunca tenha usado Git ou GitHub antes**. O passo a passo abaixo explica tudo com calma e exemplos.
 
