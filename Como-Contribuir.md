@@ -9,8 +9,8 @@
   - [5. Crie um commit com uma mensagem clara](#5-crie-um-commit-com-uma-mensagem-clara)
   - [6. Envie sua branch para o GitHub (push)](#6-envie-sua-branch-para-o-github-push)
   - [7. Crie um Pull Request](#7-crie-um-pull-request)
-- [🛠️Dicas úteis](#dicas-úteis)
-- [🧭Em caso de dúvida...](#-em-caso-de-dúvida)
+- [Dicas úteis](#dicas-úteis)
+- [Em caso de dúvida...](#em-caso-de-dúvida)
 
 # Como Contribuir
 
@@ -205,7 +205,7 @@ git checkout -b wip-nova-branch
 
 ***
 
-### 🧭 Em caso de dúvida...
+### Em caso de dúvida...
 * Se algo der errado:
 
    * Pergunte ao professor ou monitores.
