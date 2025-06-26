@@ -10,7 +10,7 @@
   - [6. Envie sua branch para o GitHub (push)](#6-envie-sua-branch-para-o-github-push)
   - [7. Crie um Pull Request](#7-crie-um-pull-request)
 - [🛠️Dicas úteis](#-dicas-úteis)
-- [🧭 Em caso de dúvida...](#-em-caso-de-dúvida)
+- [🧭Em caso de dúvida...](#-em-caso-de-dúvida)
 
 # Como Contribuir
 
