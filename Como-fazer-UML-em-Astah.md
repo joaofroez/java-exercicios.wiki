@@ -54,13 +54,17 @@ Após terminar o seu diagrama, salve na pasta desejada clicando em "File> Save A
 <img src="https://github.com/user-attachments/assets/fa9de8bd-d0df-4dd1-893a-1e8b5a242fd5" alt="300" width="500"/>
 
 
-## 9. Enviar o Arquivo para o Pull Request
+## 9. Enviar o Arquivo para o Pull Request 
+> Este é um passo a passo resumido, para mais detalhes acesse:
+[Como contribuir](./Como-Contribuir)
 
-1. Clone o repositório onde deseja armazenar;
-2. Crie uma branch;
-2. Crie uma nova pasta no "case-study" com o nome da sua UML;
-3. Abra o seu explorador onde guardou o arquivo .asta e o arraste para a pasta no VSCode.
-
+1. Crie um fork do repositório original;
+2. Clone o fork para sua IDE;
+3. Crie uma nova branch;
+4. Crie uma nova pasta dentro "case-study" com o nome da sua UML e uma subpasta model para guardar o arquivo .asta;
+5. Abra o seu explorador onde guardou o arquivo .asta e o arraste para a pasta model;
+6. Envie esta branch para seu repositório no GitHub;
+7. Crie um Pull Request;
 
 
 
