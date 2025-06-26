@@ -69,7 +69,7 @@
 
 ---
 
-## 🌐 IX. Assistir e reproduzir a playlist: **[Construindo uma Aplicação Java para Web com JSP + MVC + BD](https://www.youtube.com/playlist?list=PLdvD02W3316JtVoctAc_Dg_1PefHgaFYI)**
+## 🌐 IX. Assistir e reproduzir a playlist: **[Construindo uma Aplicação Java para Web com JSP + MVC + BD](https://www.youtube.com/playlist?list=PLdvD02W3316Ix5xrHWVNyhjchB8YE_hk4)**
 
 - 🚀 Criando e configurando o projeto: vídeos 1 a 3  
 - 🔄 Servlets e os métodos GET e POST: vídeos 4 a 8  
