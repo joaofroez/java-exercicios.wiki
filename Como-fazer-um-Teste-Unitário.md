@@ -133,12 +133,5 @@ Os resultados são exibidos com ícones:
 
 ---
 
-## 🚀 Próximos Passos
-
-- Explore outras anotações do JUnit:
-  - `@BeforeEach`, `@AfterEach`, `@BeforeAll`, `@AfterAll`
-- Use bibliotecas como **Mockito** para criar mocks e isolar testes de dependências externas.
-
----
 
 
