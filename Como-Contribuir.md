@@ -143,7 +143,7 @@ Agora o professor poderá revisar e aceitar sua contribuição.
 ***
 
 
-## 🛠️Dicas úteis
+## Dicas úteis
 
 * Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
 Para atualizar o repositório original para sua cópia (fork) e IDE, realize os seguintes comandos:
