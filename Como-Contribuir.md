@@ -1,3 +1,17 @@
+- [Sobre](#sobre)
+- [Pré-requisitos](#pré-requisitos)
+- [O que significa “contribuir”?](#o-que-significa-contribuir)
+- [Etapas para contribuir](#etapas-para-contribuir)
+  - [1. Faça um Fork do repositório](#1-faça-um-fork-do-repositório)
+  - [2. Clone o repositório forkado](#2-clone-o-repositório-forkado)
+  - [3. Crie uma nova branch](#3-crie-uma-nova-branch)
+  - [4. Faça suas alterações e adicione os arquivos](#4-faça-suas-alterações-e-adicione-os-arquivos)
+  - [5. Crie um commit com uma mensagem clara](#5-crie-um-commit-com-uma-mensagem-clara)
+  - [6. Envie sua branch para o GitHub (push)](#6-envie-sua-branch-para-o-github-push)
+  - [7. Crie um Pull Request](#7-crie-um-pull-request)
+- [🛠️ Dicas úteis](#🛠️-dicas-úteis)
+- [🧭 Em caso de dúvida...](#-em-caso-de-dúvida)
+
 # Como Contribuir
 
 Esta página foi criada especialmente para te ajudar a contribuir com o repositório da disciplina, mesmo que você **nunca tenha usado Git ou GitHub antes**. O passo a passo abaixo explica tudo com calma e exemplos.
