@@ -9,7 +9,7 @@
   - [5. Crie um commit com uma mensagem clara](#5-crie-um-commit-com-uma-mensagem-clara)
   - [6. Envie sua branch para o GitHub (push)](#6-envie-sua-branch-para-o-github-push)
   - [7. Crie um Pull Request](#7-crie-um-pull-request)
-- [Dicas úteis](#dicas-úteis)
+- [🛠️Dicas úteis](#-dicas-úteis)
 - [🧭 Em caso de dúvida...](#-em-caso-de-dúvida)
 
 # Como Contribuir
@@ -143,7 +143,7 @@ Agora o professor poderá revisar e aceitar sua contribuição.
 ***
 
 
-## Dicas úteis
+## 🛠️Dicas úteis
 
 * Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
 Para atualizar o repositório original para sua cópia (fork) e IDE, realize os seguintes comandos:
