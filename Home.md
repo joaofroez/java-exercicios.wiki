@@ -5,7 +5,7 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 
 ## 📑 Sumário
 
-- [📘 Sobre o repositório](#material-complementar)
+- [📘 Sobre o repositório](./Sobre-o-repositório)
 - [🤝 Como Contribuir](./Como-Contribuir)
 - [💬 Nomenclatura](./Nomenclatura)
 - [📖​ Material Didático](./Material-Didático)
