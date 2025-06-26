@@ -7,6 +7,7 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 
 - [📘 Sobre o repositório](./Sobre-o-repositório)
 - [🤝 Como Contribuir](./Como-Contribuir)
+- [🚚​ Roteiro para Estudos On-Line](./roteiro-online)
 - [💬 Nomenclatura](./Nomenclatura)
 - [📖​ Material Didático](./Material-Didático)
 
