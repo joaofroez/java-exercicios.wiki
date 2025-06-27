@@ -40,12 +40,20 @@ src/
 │   └── PessoaDAO.java
 └── db.txt (simulação de banco)
 ```
+🚦 Funcionamento do Fluxo MVC (Conforme o quadro)
+1. O usuário interage com a View (entrada de dados, clique, texto).
 
+2. A View envia essa ação para o Controller.
+
+3. O Controller processa o que foi enviado e, se necessário, faz requisições ao Model (como salvar, buscar ou atualizar dados).
+
+4. O Model acessa o banco de dados (através de um DAO - Data Access Object).
+
+5. O resultado retorna do Model para o Controller, que então atualiza a View.
 ---
 
 ## 💡 Exemplo Prático: Cadastro de Pessoa
 
----
 
 ### 🔹 1. Model (Pessoa.java)
 
@@ -78,8 +86,6 @@ public class Pessoa {
 }
 ```
 
----
-
 ### 🔸 2. DAO (PessoaDAO.java)
 
 ```java
@@ -96,8 +102,6 @@ public class PessoaDAO {
 }
 ```
 
----
-
 ### 🔹 3. Controller (PessoaController.java)
 
 ```java
@@ -113,8 +117,6 @@ public class PessoaController {
     }
 }
 ```
-
----
 
 ### 🔸 4. View (PessoaScan.java)
 
