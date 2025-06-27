@@ -23,6 +23,8 @@ Usuário ⇄ View ⇄ Controller ⇄ Model ⇄ DAO ⇄ Banco de Dados
                               ↑
                            Lógica
 ```
+![image](https://github.com/user-attachments/assets/862a8e0d-2407-44f3-85ff-46d04acf3c64)
+
 ### 🚦 Funcionamento do Fluxo MVC (Conforme o quadro)
 1. O usuário interage com a View (entrada de dados, clique, texto).
 
