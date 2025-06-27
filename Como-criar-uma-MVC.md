@@ -23,24 +23,7 @@ Usuário ⇄ View ⇄ Controller ⇄ Model ⇄ DAO ⇄ Banco de Dados
                               ↑
                            Lógica
 ```
-
----
-
-## 🗂 Estrutura de Diretórios
-
-```
-src/
-├── view/
-│   └── PessoaScan.java
-├── controller/
-│   └── PessoaController.java
-├── model/
-│   └── Pessoa.java
-├── dao/
-│   └── PessoaDAO.java
-└── db.txt (simulação de banco)
-```
-🚦 Funcionamento do Fluxo MVC (Conforme o quadro)
+### 🚦 Funcionamento do Fluxo MVC (Conforme o quadro)
 1. O usuário interage com a View (entrada de dados, clique, texto).
 
 2. A View envia essa ação para o Controller.
@@ -50,6 +33,23 @@ src/
 4. O Model acessa o banco de dados (através de um DAO - Data Access Object).
 
 5. O resultado retorna do Model para o Controller, que então atualiza a View.
+---
+
+## 🗂 Estrutura de Diretórios
+
+```
+src/
+├── view/
+│   └── PessoaScan.java          -> Classe que interage com o usuário (entrada/saída)
+├── controller/
+│   └── PessoaController.java    -> Classe que faz o meio de campo View <-> Model
+├── model/
+│   └── Pessoa.java              -> Classe que representa os dados (nome, etc.)
+├── dao/
+│   └── PessoaDAO.java           -> Classe que salva, busca, edita e remove do banco
+└── db.txt (simulação de banco)
+```
+
 ---
 
 ## 💡 Exemplo Prático: Cadastro de Pessoa
