@@ -1,6 +1,6 @@
-# Introdução à Programação Orientada a Objetos (POO)
 
-Este documento aborda os conceitos fundamentais da Programação Orientada a Objetos (POO), um paradigma de programação que revolucionou a forma como desenvolvemos software.
+
+Abordo aqui os conceitos fundamentais e iniciais da Programação Orientada a Objetos (POO), um paradigma de programação que revolucionou a forma como desenvolvemos software.
 
 ---
 
