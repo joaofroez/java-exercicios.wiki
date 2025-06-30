@@ -1,5 +1,5 @@
 
-Abordo conceitos fundamentais e iniciais da Programação Orientada a Objetos (POO).
+Abordo aqui os conceitos fundamentais e iniciais da Programação Orientada a Objetos (POO).
 
 ---
 
