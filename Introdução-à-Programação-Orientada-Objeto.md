@@ -42,6 +42,10 @@ Um Objeto é uma instância de uma classe. É a materialização do molde. Se a 
 
 ### Exemplo Prático: Classe Carro e seus Objetos
 
+
+![](https://miro.medium.com/v2/resize:fit:720/format:webp/1*KrG9NAWZ7JastNUeNpOAGg.png)
+
+---
 Vamos imaginar uma classe Carro.
 
 - Classe: Carro  
