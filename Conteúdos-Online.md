@@ -16,15 +16,15 @@
 
 5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/user-attachments/files/21085068/Java-Basico_aula-05.-.Pacotes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21085069/Java-Basico_aula-05.-.Pacotes.pptx)
 
-6. [Visibilidade de Atributos](https://youtu.be/ya0jZE7aeD4)  
-7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI) 
-8. [Parâmetros](https://youtu.be/NPDJp7rs9Kc)  
-9. [Encapsulamento](https://youtu.be/ib7CfoNXL8Y)  
+6. [Visibilidade de Atributos](https://youtu.be/ya0jZE7aeD4)   - EM DESENVOLVIMENTO
+7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI)  - EM DESENVOLVIMENTO
+8. [Parâmetros](https://youtu.be/NPDJp7rs9Kc)   - EM DESENVOLVIMENTO
+9. [Encapsulamento](https://youtu.be/ib7CfoNXL8Y)   - EM DESENVOLVIMENTO
 10. [Construtor](https://youtu.be/ifQH1B_e5Fc)
-11. [Sobrecarga de Métodos](https://www.youtube.com/watch?v=UylSGcikxf8&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=12&pp=iAQB)
-12. [Herança](https://www.youtube.com/watch?v=7PP0lb10p1k&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=13&pp=iAQB)
-13. [Classes abstratas](https://www.youtube.com/watch?v=E1ruNBI3aUE&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=14&pp=iAQB)
-14. [Interface](https://www.youtube.com/watch?v=f-jMTxQ-x64&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=15&pp=iAQB)
+11. [Sobrecarga de Métodos](https://www.youtube.com/watch?v=UylSGcikxf8&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=12&pp=iAQB)  - EM DESENVOLVIMENTO
+12. [Herança](https://www.youtube.com/watch?v=7PP0lb10p1k&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=13&pp=iAQB)  - EM DESENVOLVIMENTO
+13. [Classes abstratas](https://www.youtube.com/watch?v=E1ruNBI3aUE&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=14&pp=iAQB)  - EM DESENVOLVIMENTO
+14. [Interface](https://www.youtube.com/watch?v=f-jMTxQ-x64&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=15&pp=iAQB)  - EM DESENVOLVIMENTO
 
 ---
 
