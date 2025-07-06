@@ -10,7 +10,7 @@
 
 2. [Classes Executáveis](https://youtu.be/Giv209gfwrA) | [Download da Aula em PDF](https://github.com/user-attachments/files/21083049/Java-Basico_aula-02.-.Classes.Executaveis.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21083047/Java-Basico_aula-02.-.Classes.Executaveis.pptx)
 
-3. [Classes](https://youtu.be/Noam3j9t0rY)  | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx)
+3. [Classes](https://youtu.be/Noam3j9t0rY)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21084037/Java-Basico_aula-03.-.Classes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21084038/Java-Basico_aula-03.-.Classes.pptx)
 
 4. [Objetos](https://youtu.be/X1PJF-D4huk)  | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx)
 
