@@ -12,7 +12,7 @@
 
 3. [Classes](https://youtu.be/Noam3j9t0rY)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21084037/Java-Basico_aula-03.-.Classes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21084038/Java-Basico_aula-03.-.Classes.pptx)
 
-4. [Objetos](https://youtu.be/X1PJF-D4huk)  | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx)
+4. [Objetos](https://youtu.be/X1PJF-D4huk)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21084660/Java-Basico_aula-04.-.Objetos.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21084662/Java-Basico_aula-04.-.Objetos.pptx)
 
 5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx)
 
