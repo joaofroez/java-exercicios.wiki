@@ -14,7 +14,7 @@
 
 4. [Objetos](https://youtu.be/X1PJF-D4huk)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21084660/Java-Basico_aula-04.-.Objetos.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21084662/Java-Basico_aula-04.-.Objetos.pptx)
 
-5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx)
+5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/user-attachments/files/21085068/Java-Basico_aula-05.-.Pacotes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21085069/Java-Basico_aula-05.-.Pacotes.pptx)
 
 6. [Visibilidade de Atributos](https://youtu.be/ya0jZE7aeD4)  
 7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI) 
